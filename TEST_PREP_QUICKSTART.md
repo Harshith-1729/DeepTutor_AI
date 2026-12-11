@@ -93,7 +93,7 @@ A: SAT is English-focused anyway. TOEFL is specifically designed for non-native 
 | Practice | Various problem types | Realistic test format |
 | Grading | Conceptual correctness | Test score focused |
 | Strategy | N/A | Time management, question prioritization |
-| Common errors | Content gaps | Test-taking traps |
+| Common errors | Content gaps | Content gaps + Test-taking traps |
 
 ## To get started
 
