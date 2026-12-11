@@ -1,6 +1,6 @@
 # Contributing to DeepTutor.AI
 
-Thank you for helping make DeepTutor.AI better! ❤️
+Thank you for helping make DeepTutor.AI better! 
 
 ## Getting Started
 
