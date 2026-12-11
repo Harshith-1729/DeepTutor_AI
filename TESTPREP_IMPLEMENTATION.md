@@ -148,13 +148,3 @@ The implementation is designed to easily support additional test prep courses:
 5. Use Practice tab to generate authentic test questions
 6. Track progress in Progress tab by concept
 
-## Future Enhancement Ideas
-
-- Add target score tracking (e.g., "I want a 1500 on SAT")
-- Create practice test sequences (linear/randomly shuffled)
-- Add time management coaching with actual timer
-- Offer test-specific vocabulary lists
-- Support additional tests (GRE, GMAT, ACT, etc.)
-- Add score prediction based on practice performance
-- Create study schedules for different prep timeframes
-
