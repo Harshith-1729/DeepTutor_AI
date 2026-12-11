@@ -5,20 +5,67 @@ local model via [Ollama](https://ollama.com) and looks things up on the web, so 
 is no API key and no per-token cost. It teaches, resolves doubts, reads photographed
 homework, and sets graded practice.
 
-## Running it
+## Running It
+
+Open two terminal windows.
+
+### Terminal 1
+
+```bash
+git clone https://github.com/YOUR_USERNAME/DeepTutor_AI.git
+cd DeepTutor_AI
+python -m venv .venv
+```
+
+Activate the environment:
+
+**macOS/Linux:**
+
+```bash
+source .venv/bin/activate
+```
+
+**Windows:**
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+Install dependencies and download the Ollama models:
 
 ```bash
 pip install -r requirements.txt
+ollama pull qwen2.5:7b
+ollama pull qwen2.5vl:7b  # Optional: for photo uploads
+```
 
-ollama pull qwen2.5:7b            # the tutor model (~4.7 GB, one time)
-ollama pull qwen2.5vl:7b          # optional: only needed to read photo uploads
-ollama serve                      # or just open the Ollama app
+Start Ollama:
 
+```bash
+ollama serve
+```
+
+Alternatively, start Ollama using the desktop application.
+
+### Terminal 2
+
+**macOS/Linux:**
+
+```bash
+cd /path/to/DeepTutor_AI
+source .venv/bin/activate
 streamlit run app.py
 ```
 
-Override the defaults with environment variables if you want a different model:
+**Windows:**
 
+```powershell
+cd C:\path\to\DeepTutor_AI
+.venv\Scripts\Activate.ps1
+streamlit run app.py
+```
+
+Open `http://localhost:8501` in your browser.
 | Variable | Default | Purpose |
 | --- | --- | --- |
 | `TUTOR_MODEL` | `qwen2.5:7b` | Main chat and practice model. Must support tool calling. |
