@@ -2,7 +2,7 @@
 
 ## What's New
 
-Your DeepTutor.AI now supports **standardized test preparation** for:
+DeepTutor.AI now supports **standardized test preparation** for:
 - **SAT** (Reading & Writing, Math)
 - **TOEFL** (Test of English as a Foreign Language)
 - **IELTS** (International English Language Testing System)
