@@ -101,7 +101,6 @@ A: SAT is English-focused anyway. TOEFL is specifically designed for non-native 
 streamlit run app.py
 # Select SAT, TOEFL, or IELTS
 # Choose your teaching mode
-# Start learning!
 ```
 
 ---
